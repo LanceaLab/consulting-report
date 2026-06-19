@@ -1,0 +1,65 @@
+templates:
+  classic-consulting:
+    name: 经典咨询
+    primary_color: "#1a365d"
+    secondary_color: "#2c5282"
+    accent_color: "#d69e2e"
+    risk_color: "#c53030"
+    neutral: ["#f7fafc", "#e2e8f0", "#a0aec0", "#4a5568", "#1a202c"]
+    font_heading: "system-ui, sans-serif"
+    font_body: "Georgia, serif"
+    
+  board-brief:
+    name: 董事会简报
+    primary_color: "#1a1a1a"
+    secondary_color: "#4a4a4a"
+    accent_color: "#dc2626"
+    risk_color: "#dc2626"
+    neutral: ["#ffffff", "#f5f5f5", "#d4d4d4", "#737373", "#262626"]
+    font_heading: "system-ui, sans-serif"
+    font_body: "system-ui, sans-serif"
+    
+  market-intelligence:
+    name: 市场情报
+    primary_color: "#065f46"
+    secondary_color: "#047857"
+    accent_color: "#ea580c"
+    risk_color: "#dc2626"
+    neutral: ["#f0fdf4", "#dcfce7", "#86efac", "#4ade80", "#166534"]
+    font_heading: "system-ui, sans-serif"
+    font_body: "system-ui, sans-serif"
+    
+  investment-memo:
+    name: 投资备忘录
+    primary_color: "#14532d"
+    secondary_color: "#166534"
+    accent_color: "#ca8a04"
+    risk_color: "#b91c1c"
+    neutral: ["#fefce8", "#fef9c3", "#a3a3a3", "#525252", "#1c1917"]
+    font_heading: "system-ui, sans-serif"
+    font_body: "Georgia, serif"
+    
+  risk-review:
+    name: 风险评估
+    primary_color: "#7f1d1d"
+    secondary_color: "#991b1b"
+    accent_color: "#ca8a04"
+    success_color: "#15803d"
+    neutral: ["#fef2f2", "#fee2e2", "#fca5a5", "#78716c", "#1c1917"]
+    font_heading: "system-ui, sans-serif"
+    font_body: "system-ui, sans-serif"
+    
+  product-strategy:
+    name: 产品战略
+    primary_color: "#581c87"
+    secondary_color: "#7c3aed"
+    accent_color: "#2563eb"
+    risk_color: "#dc2626"
+    neutral: ["#faf5ff", "#e9d5ff", "#c4b5fd", "#6b7280", "#18181b"]
+    font_heading: "system-ui, sans-serif"
+    font_body: "system-ui, sans-serif"
+
+exhibit_count_guide:
+  minimal: 3-5
+  standard: 5-8
+  data_intensive: 8-12
